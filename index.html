@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexGen CPU — Procesadores de Última Generación</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="header-noise"></div>
+    <div class="header-inner container">
+      <div class="logo">
+        <span class="logo-icon">⬡</span>
+        <span class="logo-text">NEX<em>GEN</em>CPU</span>
+      </div>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#procesadores">Procesadores</a></li>
+          <li><a href="#arquitectura">Arquitectura</a></li>
+          <li><a href="#comparativa">Comparativa</a></li>
+          <li><a href="#noticias">Noticias</a></li>
+          <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="hero">
+      <div class="hero-label">// ERA POST-SILICIO 2025</div>
+      <h1 class="hero-title">
+        <span>PROCESADORES</span>
+        <span class="hero-accent">ÚLTIMA</span>
+        <span>GENERACIÓN</span>
+      </h1>
+      <p class="hero-sub">Arquitecturas que redefinen lo posible. Rendimiento sin precedentes para la era de la IA.</p>
+      <div class="hero-stats">
+        <div class="stat"><strong>3 nm</strong><span>Nodo de proceso</span></div>
+        <div class="stat"><strong>192</strong><span>Núcleos máx.</span></div>
+        <div class="stat"><strong>6 GHz</strong><span>Velocidad boost</span></div>
+      </div>
+      <div class="hero-scroll-hint">⬇ SCROLL</div>
+    </div>
+  </header>
+
+  <!-- ========== MAIN ========== -->
+  <main>
+
+    <!-- SECTION 1: Procesadores destacados -->
+    <section id="procesadores" class="section-processors">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 01 — LINEUP 2025</span>
+          <h2>Los Procesadores que<br/><em>Lideran el Mercado</em></h2>
+        </div>
+
+        <div class="cards-grid">
+
+          <article class="cpu-card cpu-card--featured">
+            <div class="cpu-badge">FLAGSHIP</div>
+            <div class="cpu-brand">Intel</div>
+            <h3 class="cpu-name">Core Ultra 9 285K</h3>
+            <p class="cpu-gen">Arrow Lake — 14ª Gen</p>
+            <ul class="cpu-specs">
+              <li><span>Núcleos</span><strong>24 (8P + 16E)</strong></li>
+              <li><span>Frecuencia base</span><strong>3.7 GHz</strong></li>
+              <li><span>Frecuencia turbo</span><strong>5.7 GHz</strong></li>
+              <li><span>Caché L3</span><strong>36 MB Intel Smart</strong></li>
+              <li><span>TDP</span><strong>125 W</strong></li>
+              <li><span>Proceso</span><strong>Intel 20A / TSMC 3 nm</strong></li>
+            </ul>
+            <p class="cpu-desc">Arrow Lake introduce la arquitectura híbrida de nueva generación con soporte nativo para IA on-device a través de las nuevas unidades NPU integradas, capaces de 48 TOPS.</p>
+          </article>
+
+          <article class="cpu-card">
+            <div class="cpu-brand">AMD</div>
+            <h3 class="cpu-name">Ryzen 9 9950X</h3>
+            <p class="cpu-gen">Granite Ridge — Zen 5</p>
+            <ul class="cpu-specs">
+              <li><span>Núcleos</span><strong>16 / 32 hilos</strong></li>
+              <li><span>Frecuencia base</span><strong>4.3 GHz</strong></li>
+              <li><span>Frecuencia turbo</span><strong>5.7 GHz</strong></li>
+              <li><span>Caché L3</span><strong>64 MB AMD3D</strong></li>
+              <li><span>TDP</span><strong>170 W</strong></li>
+              <li><span>Proceso</span><strong>TSMC 4 nm</strong></li>
+            </ul>
+            <p class="cpu-desc">La arquitectura Zen 5 representa un salto IPC del 16% respecto a Zen 4, con mejoras sustanciales en el rendimiento de cargas vectoriales y aprendizaje automático.</p>
+          </article>
+
+          <article class="cpu-card">
+            <div class="cpu-brand">Apple</div>
+            <h3 class="cpu-name">M4 Ultra</h3>
+            <p class="cpu-gen">Apple Silicon — 4ª Gen</p>
+            <ul class="cpu-specs">
+              <li><span>Núcleos CPU</span><strong>32 (16P + 16E)</strong></li>
+              <li><span>Núcleos GPU</span><strong>80</strong></li>
+              <li><span>Núcleos Neural</span><strong>32</strong></li>
+              <li><span>Memoria unif.</span><strong>192 GB</strong></li>
+              <li><span>Ancho de banda</span><strong>800 GB/s</strong></li>
+              <li><span>Proceso</span><strong>TSMC 3 nm (N3E)</strong></li>
+            </ul>
+            <p class="cpu-desc">El M4 Ultra fusiona dos chips M4 Max mediante la tecnología UltraFusion, ofreciendo 38 TOPS de rendimiento neuronal y un ancho de banda de memoria sin igual en el mercado de consumo.</p>
+          </article>
+
+          <article class="cpu-card">
+            <div class="cpu-brand">Qualcomm</div>
+            <h3 class="cpu-name">Snapdragon X Elite</h3>
+            <p class="cpu-gen">Oryon — Gen 1</p>
+            <ul class="cpu-specs">
+              <li><span>Núcleos</span><strong>12 Oryon</strong></li>
+              <li><span>Frecuencia turbo</span><strong>4.3 GHz</strong></li>
+              <li><span>NPU</span><strong>45 TOPS</strong></li>
+              <li><span>GPU</span><strong>Adreno X1</strong></li>
+              <li><span>TDP</span><strong>23 W</strong></li>
+              <li><span>Proceso</span><strong>TSMC 4 nm</strong></li>
+            </ul>
+            <p class="cpu-desc">Primer procesador basado en la arquitectura Oryon de Nuvia, diseñado para PCs Copilot+. Ofrece el mayor rendimiento por watt en plataformas Windows, con enfoque total en IA local.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Arquitectura -->
+    <section id="arquitectura" class="section-arch">
+      <div class="arch-bg-line"></div>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 02 — UNDER THE HOOD</span>
+          <h2>Innovaciones en<br/><em>Arquitectura</em></h2>
+        </div>
+
+        <div class="arch-grid">
+          <div class="arch-item">
+            <div class="arch-icon">◈</div>
+            <h3>Diseño Chiplet</h3>
+            <p>La modularidad de chiplets permite combinar nodos de proceso especializados: lógica de cómputo en 3 nm, E/S en 6 nm y caché en 5 nm. Esto reduce costes de fabricación y aumenta los rendimientos en producción.</p>
+          </div>
+          <div class="arch-item">
+            <div class="arch-icon">◉</div>
+            <h3>Caché 3D V-Cache</h3>
+            <p>La tecnología de apilamiento vertical de AMD coloca hasta 192 MB de SRAM directamente sobre los núcleos CCD, reduciendo la latencia de acceso en un 60% en aplicaciones de renderizado y simulación.</p>
+          </div>
+          <div class="arch-item">
+            <div class="arch-icon">⬡</div>
+            <h3>Núcleos Híbridos</h3>
+            <p>La combinación de núcleos de rendimiento (P-cores) con núcleos de eficiencia (E-cores) permite gestionar dinámicamente la carga de trabajo, extendiendo la autonomía y reduciendo el consumo en reposo.</p>
+          </div>
+          <div class="arch-item">
+            <div class="arch-icon">⟁</div>
+            <h3>Unidades NPU Integradas</h3>
+            <p>Los nuevos procesadores integran unidades de procesamiento neuronal capaces de ejecutar modelos LLM locales, reconocimiento de voz y generación de imágenes sin depender de la nube ni la GPU discreta.</p>
+          </div>
+          <div class="arch-item">
+            <div class="arch-icon">⊕</div>
+            <h3>PCIe 5.0 y DDR5</h3>
+            <p>La nueva generación estándariza PCIe 5.0 con 128 GB/s de ancho de banda, junto a controladores DDR5 de cuádruple canal que alcanzan velocidades de 7200+ MT/s en configuraciones XMP/EXPO.</p>
+          </div>
+          <div class="arch-item">
+            <div class="arch-icon">◐</div>
+            <h3>Fabricación 3 nm TSMC</h3>
+            <p>El nodo N3E de TSMC aumenta la densidad de transistores en un 60% frente a 5 nm, con una reducción del consumo del 30% a igual rendimiento, posibilitando más de 20 mil millones de transistores por chip.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Comparativa -->
+    <section id="comparativa" class="section-compare">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 03 — BENCHMARK</span>
+          <h2>Comparativa de<br/><em>Rendimiento</em></h2>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Procesador</th>
+                <th>Cinebench R24 (MT)</th>
+                <th>Cinebench R24 (ST)</th>
+                <th>Blender</th>
+                <th>TDP</th>
+                <th>Precio aprox.</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-highlight">
+                <td><strong>Intel Core Ultra 9 285K</strong></td>
+                <td>41,200</td>
+                <td>2,410</td>
+                <td>7 min 12 s</td>
+                <td>125 W</td>
+                <td>$589 USD</td>
+              </tr>
+              <tr>
+                <td><strong>AMD Ryzen 9 9950X</strong></td>
+                <td>43,500</td>
+                <td>2,380</td>
+                <td>6 min 58 s</td>
+                <td>170 W</td>
+                <td>$649 USD</td>
+              </tr>
+              <tr>
+                <td><strong>Apple M4 Ultra</strong></td>
+                <td>60,400</td>
+                <td>3,910</td>
+                <td>4 min 30 s</td>
+                <td>~80 W</td>
+                <td>Integrado Mac Pro</td>
+              </tr>
+              <tr>
+                <td><strong>Qualcomm Snapdragon X Elite</strong></td>
+                <td>15,200</td>
+                <td>1,850</td>
+                <td>18 min 40 s</td>
+                <td>23 W</td>
+                <td>Integrado portátil</td>
+              </tr>
+              <tr>
+                <td><strong>AMD Ryzen 9 7950X3D</strong></td>
+                <td>38,900</td>
+                <td>2,210</td>
+                <td>8 min 01 s</td>
+                <td>120 W</td>
+                <td>$699 USD</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">* Benchmarks realizados bajo condiciones controladas de laboratorio. Los resultados pueden variar según la configuración del sistema, refrigeración y BIOS.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Noticias -->
+    <section id="noticias" class="section-news">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 04 — NOVEDADES</span>
+          <h2>Últimas Noticias<br/>del <em>Sector</em></h2>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card news-card--large">
+            <div class="news-meta"><time datetime="2025-04">ABR 2025</time> · Intel</div>
+            <h3>Intel anuncia Panther Lake: 18A con diseño de puerta de nanohojas</h3>
+            <p>La próxima generación de procesadores Intel fabricada en el nodo propio 18A promete una reducción del 40% en el consumo energético y un aumento del IPC del 20% gracias a la arquitectura de transistores RibbonFET.</p>
+            <a href="#" class="news-link">Leer más →</a>
+          </article>
+          <article class="news-card">
+            <div class="news-meta"><time datetime="2025-03">MAR 2025</time> · AMD</div>
+            <h3>AMD Zen 6 apuntará a frecuencias de 6.5 GHz con TSMC 2 nm</h3>
+            <p>Rumores confirman que la arquitectura Zen 6 utilizará el nodo N2 de TSMC para alcanzar hitos históricos de frecuencia manteniendo un TDP competitivo.</p>
+            <a href="#" class="news-link">Leer más →</a>
+          </article>
+          <article class="news-card">
+            <div class="news-meta"><time datetime="2025-02">FEB 2025</time> · Qualcomm</div>
+            <h3>Snapdragon X2 traerá hasta 100 TOPS de rendimiento neuronal</h3>
+            <p>Qualcomm prepara la segunda generación de su plataforma Copilot+ duplicando la capacidad NPU y añadiendo soporte para pantallas OLED de 165 Hz.</p>
+            <a href="#" class="news-link">Leer más →</a>
+          </article>
+          <article class="news-card">
+            <div class="news-meta"><time datetime="2025-01">ENE 2025</time> · TSMC</div>
+            <h3>TSMC inicia producción en masa del nodo N2 para el Q4 2025</h3>
+            <p>La fundición taiwanesa confirma que el nodo de 2 nm comenzará producción en masa en el último trimestre del año, alimentando los chips de Apple, AMD e Intel de próxima generación.</p>
+            <a href="#" class="news-link">Leer más →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Formulario de contacto -->
+    <section id="contacto" class="section-contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 05 — CONTACTO</span>
+          <h2>¿Tienes Preguntas?<br/><em>Escríbenos</em></h2>
+        </div>
+
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <p>Somos un equipo de apasionados por el hardware y la tecnología. Contáctanos para consultas sobre compatibilidad, recomendaciones de compra o colaboraciones editoriales.</p>
+            <ul class="contact-details">
+              <li><span>✉</span> hermyrivas@gmail.com</li>
+              <li><span>📍</span> Santa Ana, El Salvador</li>
+              <li><span>⏱</span> Respuesta en &lt; 24 horas</li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="nombre">Nombre completo *</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+              <span class="form-error" id="error-nombre"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Correo electrónico *</label>
+              <input type="email" id="email" name="email" placeholder="tu@email.com" required />
+              <span class="form-error" id="error-email"></span>
+            </div>
+            <div class="form-group">
+              <label for="asunto">Asunto *</label>
+              <select id="asunto" name="asunto" required>
+                <option value="">— Selecciona un tema —</option>
+                <option value="consulta">Consulta técnica</option>
+                <option value="recomendacion">Recomendación de compra</option>
+                <option value="colaboracion">Colaboración / Prensa</option>
+                <option value="error">Reporte de error</option>
+                <option value="otro">Otro</option>
+              </select>
+              <span class="form-error" id="error-asunto"></span>
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Mensaje *</label>
+              <textarea id="mensaje" name="mensaje" rows="5" placeholder="Describe tu consulta con detalle..." required></textarea>
+              <span class="form-error" id="error-mensaje"></span>
+            </div>
+            <div class="form-group form-check">
+              <input type="checkbox" id="privacidad" name="privacidad" required />
+              <label for="privacidad">Acepto la política de privacidad y el tratamiento de mis datos *</label>
+              <span class="form-error" id="error-privacidad"></span>
+            </div>
+            <button type="submit" class="btn-submit">
+              <span class="btn-text">Enviar mensaje</span>
+              <span class="btn-icon">→</span>
+            </button>
+            <div class="form-success" id="formSuccess" hidden>
+              ✓ ¡Mensaje enviado! Te responderemos en menos de 24 horas.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo-icon">⬡</span>
+          <span class="logo-text">NEX<em>GEN</em>CPU</span>
+          <p>Tu fuente de referencia sobre procesadores, arquitectura y tendencias en hardware de computación.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Navegación del pie de página">
+          <div class="footer-col">
+            <h4>Contenido</h4>
+            <ul>
+              <li><a href="#procesadores">Procesadores</a></li>
+              <li><a href="#arquitectura">Arquitectura</a></li>
+              <li><a href="#comparativa">Comparativa</a></li>
+              <li><a href="#noticias">Noticias</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="#">Política de privacidad</a></li>
+              <li><a href="#">Términos de uso</a></li>
+              <li><a href="#">Cookies</a></li>
+              <li><a href="#">Aviso legal</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Síguenos</h4>
+            <ul>
+              <li><a href="#">Twitter / X</a></li>
+              <li><a href="#">YouTube</a></li>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">RSS Feed</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 NexGenCPU. Todos los derechos reservados.</p>
+        <p class="footer-made">Hecho con pasión por el hardware ⬡</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Hamburger menu
+    const hamburger = document.querySelector('.hamburger');
+    const nav = document.querySelector('.main-nav');
+    hamburger.addEventListener('click', () => {
+      const expanded = hamburger.getAttribute('aria-expanded') === 'true';
+      hamburger.setAttribute('aria-expanded', !expanded);
+      nav.classList.toggle('nav-open');
+    });
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', e => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          if (nav.classList.contains('nav-open')) {
+            nav.classList.remove('nav-open');
+            hamburger.setAttribute('aria-expanded', 'false');
+          }
+        }
+      });
+    });
+
+    // Sticky header
+    const header = document.querySelector('.site-header');
+    window.addEventListener('scroll', () => {
+      document.querySelector('.header-inner').classList.toggle('scrolled', window.scrollY > 80);
+    });
+
+    // Contact form validation
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      let valid = true;
+
+      const fields = [
+        { id: 'nombre', errId: 'error-nombre', msg: 'Por favor ingresa tu nombre.' },
+        { id: 'email', errId: 'error-email', msg: 'Por favor ingresa un correo válido.', type: 'email' },
+        { id: 'asunto', errId: 'error-asunto', msg: 'Por favor selecciona un asunto.' },
+        { id: 'mensaje', errId: 'error-mensaje', msg: 'Por favor escribe tu mensaje.' },
+      ];
+
+      fields.forEach(f => {
+        const el = document.getElementById(f.id);
+        const err = document.getElementById(f.errId);
+        let ok = el.value.trim() !== '';
+        if (f.type === 'email') ok = ok && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim());
+        err.textContent = ok ? '' : f.msg;
+        el.classList.toggle('input-error', !ok);
+        if (!ok) valid = false;
+      });
+
+      const privacy = document.getElementById('privacidad');
+      const privacyErr = document.getElementById('error-privacidad');
+      if (!privacy.checked) {
+        privacyErr.textContent = 'Debes aceptar la política de privacidad.';
+        valid = false;
+      } else {
+        privacyErr.textContent = '';
+      }
+
+      if (valid) {
+        form.hidden = true;
+        document.getElementById('formSuccess').hidden = false;
+      }
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('revealed'); observer.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.cpu-card, .arch-item, .news-card, .stat').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
